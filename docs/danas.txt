@@ -1,17 +1,6 @@
-UTO 8.12. · ujutro · 2 izmj.
-dolazak 9:10 · kraj 14:20
-1.  7:30  --- (otpada MAT)
-2.  8:20  --- (otpada OS)
-3.  9:10  Hrvatski
-4. 10:15  TZK
-5. 11:05  TZK
-6. 11:55  Engleski
-7. 12:45  Multimedija
-8. 13:35  Multimedija
-
-SRI 9.12. · ujutro · izmjene još nisu objavljene
+SRI 9.12. · ujutro · 1 izmj.
 dolazak 8:20 · kraj 14:20
-1.  7:30  ---
+1.  7:30  --- (novo)
 2.  8:20  Građa računala
 3.  9:10  Engleski
 4. 10:15  Hrvatski
@@ -19,4 +8,15 @@ dolazak 8:20 · kraj 14:20
 6. 11:55  Računalne mreže
 7. 12:45  Mikroupravljači
 8. 13:35  Mikroupravljači
-(ažurirano 07.12. 15:54)
+
+ČET 10.12. · ujutro · izmjene još nisu objavljene
+dolazak 9:10 · kraj 14:20
+1.  7:30  ---
+2.  8:20  ---
+3.  9:10  Engleski
+4. 10:15  Baze podataka
+5. 11:05  Baze podataka
+6. 11:55  Engleski
+7. 12:45  Fizika
+8. 13:35  Fizika
+(ažurirano 08.12. 16:32)
