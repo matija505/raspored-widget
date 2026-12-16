@@ -1,75 +1,75 @@
 {
- "dolazak": "12:45",
- "kraj": "18:45",
- "datum": "2026-12-16",
- "dan": "Srijeda",
- "datum_kratko": "SRI 16.12.",
- "smjena": "popodne",
+ "dolazak": "15:30",
+ "kraj": "14:20",
+ "datum": "2026-12-17",
+ "dan": "Četvrtak",
+ "datum_kratko": "ČET 17.12.",
+ "smjena": "ujutro",
  "izmjene_objavljene": true,
  "broj_izmjena": 2,
  "cijeli_dan": null,
- "skraceni_sati": false,
+ "skraceni_sati": true,
  "sati": [
   {
-   "sat": 0,
-   "od": "12:45",
-   "do": "13:30",
-   "predmet": "Primij. matem.",
-   "izvorno": "Primij. matem.",
-   "izmjena": false,
-   "otpada": false,
-   "ucionica": null,
-   "izvorna_kratica": "PM"
-  },
-  {
    "sat": 1,
-   "od": "13:35",
-   "do": "14:20",
-   "predmet": "Primij. matem.",
-   "izvorno": "Primij. matem.",
+   "od": "14:00",
+   "do": "14:40",
+   "predmet": null,
+   "izvorno": null,
    "izmjena": false,
    "otpada": false,
    "ucionica": null,
-   "izvorna_kratica": "PM"
+   "izvorna_kratica": null
   },
   {
    "sat": 2,
-   "od": "14:25",
-   "do": "15:10",
-   "predmet": "Mikroupravljači",
-   "izvorno": "Mikroupravljači",
+   "od": "14:45",
+   "do": "15:25",
+   "predmet": null,
+   "izvorno": null,
    "izmjena": false,
    "otpada": false,
    "ucionica": null,
-   "izvorna_kratica": "MIK"
+   "izvorna_kratica": null
   },
   {
    "sat": 3,
-   "od": "15:15",
-   "do": "16:00",
-   "predmet": "Mikroupravljači",
-   "izvorno": "Mikroupravljači",
+   "od": "15:30",
+   "do": "16:10",
+   "predmet": "Engleski",
+   "izvorno": "Engleski",
    "izmjena": false,
    "otpada": false,
    "ucionica": null,
-   "izvorna_kratica": "MIK"
+   "izvorna_kratica": "ENG"
   },
   {
    "sat": 4,
-   "od": "16:20",
-   "do": "17:05",
-   "predmet": "Hrvatski",
-   "izvorno": "Hrvatski",
+   "od": "16:30",
+   "do": "17:10",
+   "predmet": "Baze podataka",
+   "izvorno": "Baze podataka",
    "izmjena": false,
    "otpada": false,
    "ucionica": null,
-   "izvorna_kratica": "HRV"
+   "izvorna_kratica": "DBP"
   },
   {
    "sat": 5,
-   "od": "17:10",
+   "od": "17:15",
    "do": "17:55",
-   "predmet": "Računalne mreže",
+   "predmet": "Baze podataka",
+   "izvorno": "Baze podataka",
+   "izmjena": false,
+   "otpada": false,
+   "ucionica": null,
+   "izvorna_kratica": "DBP"
+  },
+  {
+   "sat": 6,
+   "od": "18:00",
+   "do": "18:40",
+   "predmet": "Matematika",
    "izvorno": "Engleski",
    "izmjena": true,
    "otpada": false,
@@ -77,25 +77,36 @@
    "izvorna_kratica": "ENG"
   },
   {
-   "sat": 6,
-   "od": "18:00",
-   "do": "18:45",
-   "predmet": "Računalne mreže",
-   "izvorno": "Matematika",
+   "sat": 7,
+   "od": "18:45",
+   "do": "19:25",
+   "predmet": "Matematika",
+   "izvorno": "Fizika",
    "izmjena": true,
    "otpada": false,
    "ucionica": null,
-   "izvorna_kratica": "MAT"
+   "izvorna_kratica": "FIZ"
+  },
+  {
+   "sat": 8,
+   "od": "13:35",
+   "do": "14:20",
+   "predmet": "Fizika",
+   "izvorno": "Fizika",
+   "izmjena": false,
+   "otpada": false,
+   "ucionica": null,
+   "izvorna_kratica": "FIZ"
   }
  ],
- "tekst": "SRI 16.12. · popodne · 2 izmj.\ndolazak 12:45 · kraj 18:45\n0. 12:45  Primij. matem.\n1. 13:35  Primij. matem.\n2. 14:25  Mikroupravljači\n3. 15:15  Mikroupravljači\n4. 16:20  Hrvatski\n5. 17:10  Računalne mreže (umj. ENG)\n6. 18:00  Računalne mreže (umj. MAT)",
- "tekst_kwgt": "[b]SRI 16.12. · popodne · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 12:45 · kraj 18:45\n0. 12:45  Primij. matem.\n1. 13:35  Primij. matem.\n2. 14:25  Mikroupravljači\n3. 15:15  Mikroupravljači\n4. 16:20  Hrvatski\n5. 17:10  Računalne mreže [c=#FF5252]- [s]ENG[/s][/c]\n6. 18:00  Računalne mreže [c=#FF5252]- [s]MAT[/s][/c]",
+ "tekst": "ČET 17.12. · ujutro · 2 izmj. · skraćeni sati\ndolazak 15:30 · kraj 14:20\n1. 14:00  ---\n2. 14:45  ---\n3. 15:30  Engleski\n4. 16:30  Baze podataka\n5. 17:15  Baze podataka\n6. 18:00  Matematika (umj. ENG)\n7. 18:45  Matematika (umj. FIZ)\n8. 13:35  Fizika",
+ "tekst_kwgt": "[b]ČET 17.12. · ujutro · [c=#FF5252]2 izmj.[/c] · [c=#FFB300]skraćeni sati[/c][/b]\ndolazak 15:30 · kraj 14:20\n1. 14:00  [c=#8A8A8A]---[/c]\n2. 14:45  [c=#8A8A8A]---[/c]\n3. 15:30  Engleski\n4. 16:30  Baze podataka\n5. 17:15  Baze podataka\n6. 18:00  Matematika [c=#FF5252]- [s]ENG[/s][/c]\n7. 18:45  Matematika [c=#FF5252]- [s]FIZ[/s][/c]\n8. 13:35  Fizika",
  "sljedeci": {
-  "dolazak": "12:45",
-  "kraj": "19:35",
-  "datum": "2026-12-17",
-  "dan": "Četvrtak",
-  "datum_kratko": "ČET 17.12.",
+  "dolazak": "13:35",
+  "kraj": "17:55",
+  "datum": "2026-12-18",
+  "dan": "Petak",
+  "datum_kratko": "PET 18.12.",
   "smjena": "popodne",
   "izmjene_objavljene": false,
   "broj_izmjena": 0,
@@ -106,28 +117,50 @@
     "sat": 0,
     "od": "12:45",
     "do": "13:30",
-    "predmet": "Skriptni i web",
-    "izvorno": "Skriptni i web",
+    "predmet": null,
+    "izvorno": null,
     "izmjena": false,
     "otpada": false,
     "ucionica": null,
-    "izvorna_kratica": "SJWP"
+    "izvorna_kratica": null
    },
    {
     "sat": 1,
     "od": "13:35",
     "do": "14:20",
-    "predmet": "Skriptni i web",
-    "izvorno": "Skriptni i web",
+    "predmet": "Multimedija",
+    "izvorno": "Multimedija",
     "izmjena": false,
     "otpada": false,
     "ucionica": null,
-    "izvorna_kratica": "SJWP"
+    "izvorna_kratica": "MM"
    },
    {
     "sat": 2,
     "od": "14:25",
     "do": "15:10",
+    "predmet": "Multimedija",
+    "izvorno": "Multimedija",
+    "izmjena": false,
+    "otpada": false,
+    "ucionica": null,
+    "izvorna_kratica": "MM"
+   },
+   {
+    "sat": 3,
+    "od": "15:15",
+    "do": "16:00",
+    "predmet": null,
+    "izvorno": null,
+    "izmjena": false,
+    "otpada": false,
+    "ucionica": null,
+    "izvorna_kratica": null
+   },
+   {
+    "sat": 4,
+    "od": "16:20",
+    "do": "17:05",
     "predmet": "Računalne mreže",
     "izvorno": "Računalne mreže",
     "izmjena": false,
@@ -136,66 +169,22 @@
     "izvorna_kratica": "RM"
    },
    {
-    "sat": 3,
-    "od": "15:15",
-    "do": "16:00",
-    "predmet": "TZK",
-    "izvorno": "TZK",
-    "izmjena": false,
-    "otpada": false,
-    "ucionica": null,
-    "izvorna_kratica": "TZK"
-   },
-   {
-    "sat": 4,
-    "od": "16:20",
-    "do": "17:05",
-    "predmet": "TZK",
-    "izvorno": "TZK",
-    "izmjena": false,
-    "otpada": false,
-    "ucionica": null,
-    "izvorna_kratica": "TZK"
-   },
-   {
     "sat": 5,
     "od": "17:10",
     "do": "17:55",
-    "predmet": "Hrvatski",
-    "izvorno": "Hrvatski",
+    "predmet": "Građa računala",
+    "izvorno": "Građa računala",
     "izmjena": false,
     "otpada": false,
     "ucionica": null,
-    "izvorna_kratica": "HRV"
-   },
-   {
-    "sat": 6,
-    "od": "18:00",
-    "do": "18:45",
-    "predmet": "Sat razrednika",
-    "izvorno": "Sat razrednika",
-    "izmjena": false,
-    "otpada": false,
-    "ucionica": null,
-    "izvorna_kratica": "SR"
-   },
-   {
-    "sat": 7,
-    "od": "18:50",
-    "do": "19:35",
-    "predmet": "Engleski",
-    "izvorno": "Engleski",
-    "izmjena": false,
-    "otpada": false,
-    "ucionica": null,
-    "izvorna_kratica": "ENG"
+    "izvorna_kratica": "GR"
    }
   ],
-  "tekst": "ČET 17.12. · popodne · izmjene još nisu objavljene\ndolazak 12:45 · kraj 19:35\n0. 12:45  Skriptni i web\n1. 13:35  Skriptni i web\n2. 14:25  Računalne mreže\n3. 15:15  TZK\n4. 16:20  TZK\n5. 17:10  Hrvatski\n6. 18:00  Sat razrednika\n7. 18:50  Engleski",
-  "tekst_kwgt": "[b]ČET 17.12. · popodne · izmjene još nisu objavljene[/b]\ndolazak 12:45 · kraj 19:35\n0. 12:45  Skriptni i web\n1. 13:35  Skriptni i web\n2. 14:25  Računalne mreže\n3. 15:15  TZK\n4. 16:20  TZK\n5. 17:10  Hrvatski\n6. 18:00  Sat razrednika\n7. 18:50  Engleski"
+  "tekst": "PET 18.12. · popodne · izmjene još nisu objavljene\ndolazak 13:35 · kraj 17:55\n0. 12:45  ---\n1. 13:35  Multimedija\n2. 14:25  Multimedija\n3. 15:15  ---\n4. 16:20  Računalne mreže\n5. 17:10  Građa računala",
+  "tekst_kwgt": "[b]PET 18.12. · popodne · izmjene još nisu objavljene[/b]\ndolazak 13:35 · kraj 17:55\n0. 12:45  [c=#8A8A8A]---[/c]\n1. 13:35  Multimedija\n2. 14:25  Multimedija\n3. 15:15  [c=#8A8A8A]---[/c]\n4. 16:20  Računalne mreže\n5. 17:10  Građa računala"
  },
- "oba_kwgt": "[b]SRI 16.12. · popodne · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 12:45 · kraj 18:45\n0. 12:45  Primij. matem.\n1. 13:35  Primij. matem.\n2. 14:25  Mikroupravljači\n3. 15:15  Mikroupravljači\n4. 16:20  Hrvatski\n5. 17:10  Računalne mreže [c=#FF5252]- [s]ENG[/s][/c]\n6. 18:00  Računalne mreže [c=#FF5252]- [s]MAT[/s][/c]\n\n[b]ČET 17.12. · popodne · izmjene još nisu objavljene[/b]\ndolazak 12:45 · kraj 19:35\n0. 12:45  Skriptni i web\n1. 13:35  Skriptni i web\n2. 14:25  Računalne mreže\n3. 15:15  TZK\n4. 16:20  TZK\n5. 17:10  Hrvatski\n6. 18:00  Sat razrednika\n7. 18:50  Engleski",
+ "oba_kwgt": "[b]ČET 17.12. · ujutro · [c=#FF5252]2 izmj.[/c] · [c=#FFB300]skraćeni sati[/c][/b]\ndolazak 15:30 · kraj 14:20\n1. 14:00  [c=#8A8A8A]---[/c]\n2. 14:45  [c=#8A8A8A]---[/c]\n3. 15:30  Engleski\n4. 16:30  Baze podataka\n5. 17:15  Baze podataka\n6. 18:00  Matematika [c=#FF5252]- [s]ENG[/s][/c]\n7. 18:45  Matematika [c=#FF5252]- [s]FIZ[/s][/c]\n8. 13:35  Fizika\n\n[b]PET 18.12. · popodne · izmjene još nisu objavljene[/b]\ndolazak 13:35 · kraj 17:55\n0. 12:45  [c=#8A8A8A]---[/c]\n1. 13:35  Multimedija\n2. 14:25  Multimedija\n3. 15:15  [c=#8A8A8A]---[/c]\n4. 16:20  Računalne mreže\n5. 17:10  Građa računala",
  "greska": null,
- "verzija": "9e1f548b6a",
- "azurirano": "16.12. 01:07"
+ "verzija": "9f09a2bbbc",
+ "azurirano": "16.12. 23:39"
 }
