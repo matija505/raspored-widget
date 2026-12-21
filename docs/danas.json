@@ -113,14 +113,14 @@
  "tekst": "PON 21.12. · ujutro · 2 izmj.\ndolazak 9:10 · kraj 15:10\n1.  7:30  ---\n2.  8:20  --- (otpada OS)\n3.  9:10  Sat razrednika\n4. 10:15  Građa računala\n5. 11:05  ---\n6. 11:55  ---\n7. 12:45  Baze podataka (umj. MAT)\n8. 13:35  Fizika · uč. 1-2\n9. 14:25  Vjeronauk · uč. 0-4",
  "tekst_kwgt": "[b]PON 21.12. · ujutro · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 9:10 · kraj 15:10\n1.  7:30  [c=#8A8A8A]---[/c]\n2.  8:20  [c=#FF5252]--- - [s]OS[/s][/c]\n3.  9:10  Sat razrednika\n4. 10:15  Građa računala\n5. 11:05  [c=#8A8A8A]---[/c]\n6. 11:55  [c=#8A8A8A]---[/c]\n7. 12:45  Baze podataka [c=#FF5252]- [s]MAT[/s][/c]\n8. 13:35  Fizika · uč. 1-2\n9. 14:25  Vjeronauk · uč. 0-4",
  "sljedeci": {
-  "dolazak": "7:30",
+  "dolazak": "9:10",
   "kraj": "14:20",
   "datum": "2026-12-22",
   "dan": "Utorak",
   "datum_kratko": "UTO 22.12.",
   "smjena": "ujutro",
-  "izmjene_objavljene": false,
-  "broj_izmjena": 0,
+  "izmjene_objavljene": true,
+  "broj_izmjena": 2,
   "cijeli_dan": null,
   "skraceni_sati": false,
   "sati": [
@@ -128,10 +128,10 @@
     "sat": 1,
     "od": "7:30",
     "do": "8:15",
-    "predmet": "Matematika",
+    "predmet": null,
     "izvorno": "Matematika",
-    "izmjena": false,
-    "otpada": false,
+    "izmjena": true,
+    "otpada": true,
     "ucionica": null,
     "izvorna_kratica": "MAT"
    },
@@ -139,10 +139,10 @@
     "sat": 2,
     "od": "8:20",
     "do": "9:05",
-    "predmet": "Operacijski sust.",
+    "predmet": null,
     "izvorno": "Operacijski sust.",
-    "izmjena": false,
-    "otpada": false,
+    "izmjena": true,
+    "otpada": true,
     "ucionica": null,
     "izvorna_kratica": "OS"
    },
@@ -213,11 +213,11 @@
     "izvorna_kratica": "MM"
    }
   ],
-  "tekst": "UTO 22.12. · ujutro · izmjene još nisu objavljene\ndolazak 7:30 · kraj 14:20\n1.  7:30  Matematika\n2.  8:20  Operacijski sust.\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija",
-  "tekst_kwgt": "[b]UTO 22.12. · ujutro · izmjene još nisu objavljene[/b]\ndolazak 7:30 · kraj 14:20\n1.  7:30  Matematika\n2.  8:20  Operacijski sust.\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija"
+  "tekst": "UTO 22.12. · ujutro · 2 izmj.\ndolazak 9:10 · kraj 14:20\n1.  7:30  --- (otpada MAT)\n2.  8:20  --- (otpada OS)\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija",
+  "tekst_kwgt": "[b]UTO 22.12. · ujutro · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 9:10 · kraj 14:20\n1.  7:30  [c=#FF5252]--- - [s]MAT[/s][/c]\n2.  8:20  [c=#FF5252]--- - [s]OS[/s][/c]\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija"
  },
- "oba_kwgt": "[b]PON 21.12. · ujutro · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 9:10 · kraj 15:10\n1.  7:30  [c=#8A8A8A]---[/c]\n2.  8:20  [c=#FF5252]--- - [s]OS[/s][/c]\n3.  9:10  Sat razrednika\n4. 10:15  Građa računala\n5. 11:05  [c=#8A8A8A]---[/c]\n6. 11:55  [c=#8A8A8A]---[/c]\n7. 12:45  Baze podataka [c=#FF5252]- [s]MAT[/s][/c]\n8. 13:35  Fizika · uč. 1-2\n9. 14:25  Vjeronauk · uč. 0-4\n\n[b]UTO 22.12. · ujutro · izmjene još nisu objavljene[/b]\ndolazak 7:30 · kraj 14:20\n1.  7:30  Matematika\n2.  8:20  Operacijski sust.\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija",
+ "oba_kwgt": "[b]PON 21.12. · ujutro · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 9:10 · kraj 15:10\n1.  7:30  [c=#8A8A8A]---[/c]\n2.  8:20  [c=#FF5252]--- - [s]OS[/s][/c]\n3.  9:10  Sat razrednika\n4. 10:15  Građa računala\n5. 11:05  [c=#8A8A8A]---[/c]\n6. 11:55  [c=#8A8A8A]---[/c]\n7. 12:45  Baze podataka [c=#FF5252]- [s]MAT[/s][/c]\n8. 13:35  Fizika · uč. 1-2\n9. 14:25  Vjeronauk · uč. 0-4\n\n[b]UTO 22.12. · ujutro · [c=#FF5252]2 izmj.[/c][/b]\ndolazak 9:10 · kraj 14:20\n1.  7:30  [c=#FF5252]--- - [s]MAT[/s][/c]\n2.  8:20  [c=#FF5252]--- - [s]OS[/s][/c]\n3.  9:10  Hrvatski\n4. 10:15  TZK\n5. 11:05  TZK\n6. 11:55  Engleski\n7. 12:45  Multimedija\n8. 13:35  Multimedija",
  "greska": null,
- "verzija": "8f779f7eaf",
- "azurirano": "18.12. 21:45"
+ "verzija": "81c38933a5",
+ "azurirano": "21.12. 12:38"
 }
