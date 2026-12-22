@@ -1,7 +1,7 @@
-UTO 22.12. · ujutro · izmjene još nisu objavljene
-dolazak 7:30 · kraj 14:20
-1.  7:30  Matematika
-2.  8:20  Operacijski sust.
+UTO 22.12. · ujutro · 2 izmj.
+dolazak 9:10 · kraj 14:20
+1.  7:30  --- (otpada MAT)
+2.  8:20  --- (otpada OS)
 3.  9:10  Hrvatski
 4. 10:15  TZK
 5. 11:05  TZK
@@ -9,14 +9,15 @@ dolazak 7:30 · kraj 14:20
 7. 12:45  Multimedija
 8. 13:35  Multimedija
 
-SRI 23.12. · ujutro · izmjene još nisu objavljene
-dolazak 8:20 · kraj 14:20
-1.  7:30  ---
+SRI 23.12. · ujutro · 6 izmj.
+dolazak 8:20 · kraj 11:00
+1.  7:30  --- (novo)
 2.  8:20  Građa računala
 3.  9:10  Engleski
 4. 10:15  Hrvatski
-5. 11:05  Računalne mreže
-6. 11:55  Računalne mreže
-7. 12:45  Mikroupravljači
-8. 13:35  Mikroupravljači
-(ažurirano 21.12. 21:27)
+5. 11:05  --- (otpada RM)
+6. 11:55  --- (otpada RM)
+7. 12:45  --- (otpada MIK)
+8. 13:35  --- (otpada MIK)
+9. 14:25  --- (novo)
+(ažurirano 22.12. 12:11)
